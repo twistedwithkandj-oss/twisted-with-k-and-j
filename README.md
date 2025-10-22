@@ -15,15 +15,17 @@ Each creation is designed with the intention to uplift, protect, and empower tho
 ⸻
 
 🌸 What We Do
+
 	•	Handcrafted wire-wrapped jewelry and crystal art
 	•	One-of-a-kind pieces infused with healing energy
 	•	Custom creations made to align with your soul’s energy
-  •	Provide custom wrapping upon request
+    •	Provide custom wrapping upon request
 
 ⸻
 
 🌙 Connect With Us
+
 	•	Instagram: @TwistedWithKandJ
-  •	Facebook: TwistedWithKandJ
+    •	Facebook: TwistedWithKandJ
 	•	Website: www.TwistedWithKandJ.com
 	•	Email: TwistedWithKandJ@gmail.com
